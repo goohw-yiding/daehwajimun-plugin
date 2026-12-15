@@ -16,5 +16,5 @@
     "대화 지문"
   ],
   "repository": "https://github.com/goohw-yiding/daehwajimun-plugin",
-  "icon": "icon.png"
+  "icon": ".claude-plugin/icon.png"
 }
