@@ -16,5 +16,10 @@
     "대화 지문"
   ],
   "repository": "https://github.com/goohw-yiding/daehwajimun-plugin",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "대화 지문",
+  "privacyPolicyUrl": "https://daehwajimun.com/privacy/",
+  "termsOfServiceUrl": "https://daehwajimun.com/terms/",
+  "supportUrl": "https://github.com/goohw-yiding/daehwajimun-plugin/issues",
+  "documentationUrl": "https://github.com/goohw-yiding/daehwajimun-plugin#readme"
 }
