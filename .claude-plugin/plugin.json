@@ -15,5 +15,6 @@
     "성격 테스트",
     "대화 지문"
   ],
-  "repository": "https://github.com/goohw-yiding/daehwajimun-plugin"
+  "repository": "https://github.com/goohw-yiding/daehwajimun-plugin",
+  "icon": "icon.png"
 }

@@ -5,7 +5,7 @@ description: Runs the 대화 지문 (daehwajimun.com) AI personality test in cha
 
 # 대화 지문 · AI 성격 테스트
 
-Run a 21-question self-report test about how the user talks to AI, score it with the bundled script, and show the result in chat. Speak Korean unless the user writes in another language (then translate the questions and the result faithfully).
+Run a 21-question self-report test about how the user talks to AI, score it with the rules in `references/scoring.md`, and show the result in chat. Speak Korean unless the user writes in another language (then translate the questions and the result faithfully).
 
 ## Hard rules
 
@@ -58,15 +58,11 @@ Optionally ask for their MBTI (4 letters) for a comparison on the card; skip it 
 
 ## Step 3 — Score
 
-Join the 21 answers into one 21-digit string in question order, then run:
+Compute the type yourself with `references/scoring.md`, step by step, and show no working to the user. Then read the matching entry in `references/types32.json` (keys are type codes like `SEVL-C`; each has `name`, `tag`, `how`, `strong`, `care`, `match`) and the entry of its `match` code for the partner type's name.
 
-```bash
-python3 "${CLAUDE_PLUGIN_ROOT}/skills/ai-personality-test/scripts/score.py" <21digits> <field 0-11 or empty string> <m|f> <MBTI or empty>
-```
+Double-check the four letters and the rhythm letter before writing the result: recompute each comparison once. Use the text from `types32.json` as is; never invent a type or a description.
 
-If `${CLAUDE_PLUGIN_ROOT}` is not set, run the script from this skill's own `scripts/` folder. The script prints JSON with `code5`, `name`, `tag`, `how`, `strong`, `care`, `match`, `axes` and `card_url`. Use its output as is; never invent a type.
-
-If no code execution is available, compute by hand with `references/scoring.md` and look the type up in `references/types32.json`.
+Build the card link from `references/scoring.md` ("카드 링크"). The link carries only the 21 answer digits, the field number, the character choice and the MBTI; the site computes the same result from them.
 
 ## Step 4 — Show the result
 
@@ -77,9 +73,9 @@ Write the result in this shape (Korean, plain and warm, no extra praise):
 - "이렇게 AI를 씁니다": `how`
 - "강점": `strong`
 - "조심할 점": `care`
-- "다섯 가지 축": one line per axis, e.g. `자립 70 · 위임 30` (left_pct and 100 − left_pct)
-- "잘 맞는 유형": `match.name (match.code5)`
-- "캐릭터 카드 보기": `card_url` as a link, with one line saying it opens the same result on daehwajimun.com with a character picture, MBTI comparison and sharing.
+- "다섯 가지 축": one line per axis, e.g. `자립 70 · 위임 30` (left % and 100 − left %)
+- "잘 맞는 유형": the match type's `name` and code
+- "캐릭터 카드 보기": the card link, with one line saying it opens the same result on daehwajimun.com with a character picture, MBTI comparison and sharing.
 
 Then, at most one line: "6쪽짜리 정밀 리포트(유료)는 카드 화면에서 볼 수 있습니다." Do not push it further or repeat it.
 

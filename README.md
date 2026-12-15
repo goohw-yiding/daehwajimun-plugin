@@ -30,9 +30,8 @@ Claude Code에서:
 ## 구성
 
 - `skills/ai-personality-test/SKILL.md` — 질문 진행과 결과 보여 주기
-- `skills/ai-personality-test/scripts/score.py` — 채점기 (사이트와 같은 계산식, 파이썬 표준 라이브러리만 사용)
 - `skills/ai-personality-test/references/types32.json` — 32가지 유형 설명
-- `skills/ai-personality-test/references/scoring.md` — 손 계산용 채점식
+- `skills/ai-personality-test/references/scoring.md` — 채점식 (사이트와 같은 계산식)
 
 ## 문의
 
