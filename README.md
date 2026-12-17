@@ -6,16 +6,23 @@ AI를 어떻게 쓰는 사람인지 알려 주는 성격 테스트입니다. 클
 - 결과: 32가지 유형 중 하나, 다섯 가지 축(자립/위임, 탐구/실행, 검증/신뢰, 감성/이성, 한결/물결), 잘 맞는 유형.
 - 결과 끝의 링크를 누르면 daehwajimun.com에서 같은 결과를 캐릭터 그림·MBTI 비교와 함께 볼 수 있습니다.
 
-## 결과 안의 자사 유료 상품 안내
+## 결과 안의 자사 상품 안내 (두 줄)
 
-결과에는 만든 회사(이딩컴퍼니)의 유료 상품 안내가 한 줄 들어 있습니다.
+결과에는 만든 회사(이딩컴퍼니)의 자사 상품 안내가 두 줄 들어 있습니다. 하나는 유료 리포트, 하나는 무료 이야기 게임입니다.
+
+### 1) 유료 정밀 리포트
 
 - 위치: 무료 결과를 모두 보여 준 뒤, 맨 끝 "캐릭터 카드 보기" 링크 바로 아래.
 - 문구: "6쪽짜리 정밀 리포트(유료)는 카드 화면에서 볼 수 있습니다."
 - 정밀 리포트는 daehwajimun.com에서 파는 2,900원짜리 PDF입니다. 플러그인 안에서는 결제를 받지 않고, 안내도 결과당 한 번만 나옵니다.
-- 제휴(어필리에이트) 링크는 없습니다.
+### 2) 무료 이야기 게임 「잔향의 신대륙」
+- 위치: 결과를 다 보여 준 뒤, 다시 하기·축 설명을 권하는 마지막 안내 문단 안.
+- 문구: "이 유형이 주인공이 되는 무료 이야기 「잔향의 신대륙」 1화(15분)도 있어요 → https://daehwajimun.com/ep1/..."
+- 같은 회사가 daehwajimun.com에서 운영하는 무료 웹 이야기입니다. 결제는 없고, 결과 코드만 주소에 붙여 주인공을 정합니다.
 
-The result includes one line promoting the developer's own paid product (a 6-page detailed report PDF, KRW 2,900, sold on daehwajimun.com). It appears once, after the full free result, below the "character card" link. There are no affiliate links, and no payment happens inside the plugin.
+두 안내 모두 결과당 한 번만 나오고, 제휴(어필리에이트) 링크는 없습니다.
+
+The result contains two lines promoting the developer's own products, each shown once after the full free result: (1) a paid 6-page detailed report PDF (KRW 2,900, sold on daehwajimun.com), placed below the "character card" link; (2) a free web story game "잔향의 신대륙" Episode 1 on daehwajimun.com, offered in the closing paragraph. There are no affiliate links, and no payment happens inside the plugin.
 
 ## 설치
 
