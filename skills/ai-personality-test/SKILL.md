@@ -81,4 +81,4 @@ Then, at most one line: "6쪽짜리 정밀 리포트(유료)는 카드 화면에
 
 ## Step 5 — After
 
-Offer to explain any axis or to retake the test. If they retake, start again from Step 2 with fresh answers.
+Offer to explain any axis or to retake the test. Also offer, in one line, the free story trial that uses this result as the main character: "이 유형이 주인공이 되는 무료 이야기 「잔향의 신대륙」 1화(15분)도 있어요 → https://daehwajimun.com/ep1/?t=<code5>&g=<m|f>" (use the code5 and character choice from this test). If they retake, start again from Step 2 with fresh answers.
