@@ -83,14 +83,14 @@ swap();var p=v.play();if(p&&p.catch)p.catch(function(){v.muted=true;v.play().cat
 }
 $('#skip').onclick=function(){if(curVid){var v=curVid;try{v.currentTime=Math.max(0,v.duration-0.3);}catch(e){}v.dispatchEvent(new Event('ended'));}};
 $('#snd').onclick=function(){muted=!muted;if(curVid)curVid.muted=muted;$('#snd .w').style.opacity=muted?0:1;toast(muted?'소리 끔':'소리 켬');};
-var q=[],typing=null,full='',onDone=null;
+var q=[],typing=null,full='',onDone=null,pend=null;
 function say(line,cb){
 $('#who').textContent=line.w||'';full=line.t;var el=$('#say');el.innerHTML='';$('#next').style.display='none';
 if(line.card)showCardPop();
-var plain=full.replace(/<[^>]+>/g,''),i=0;clearInterval(typing);
+var plain=full.replace(/<[^>]+>/g,''),i=0;clearInterval(typing);onDone=null;pend=cb;
 typing=setInterval(function(){i+=2;if(i>=plain.length){clearInterval(typing);typing=null;el.innerHTML=full;$('#next').style.display='flex';onDone=cb;}else el.textContent=plain.slice(0,i);},28);
 }
-function advance(){if(typing){clearInterval(typing);typing=null;$('#say').innerHTML=full;$('#next').style.display='flex';return;}if(onDone){var f=onDone;onDone=null;f();}}
+function advance(){if(typing){clearInterval(typing);typing=null;$('#say').innerHTML=full;$('#next').style.display='flex';onDone=pend;return;}if(onDone){var f=onDone;onDone=null;f();}}
 $('.box').addEventListener('click',function(e){if(e.target.closest('.ch'))return;advance();});
 document.addEventListener('keydown',function(e){if((e.key===' '||e.key==='Enter')&&$('#title').style.display==='none'&&!$('#choices').children.length){e.preventDefault();advance();}});
 function run(lines,cb){var k=0;(function nx(){if(k<lines.length)say(lines[k++],nx);else cb&&cb();})();}
@@ -123,9 +123,9 @@ orig(i);};})(scene);
 function ending(){
 S.done=1;save();drawMap();var way=S.ch.cross===0?'마음의 숲':'이성의 성채';
 $('#who').textContent='';$('#next').style.display='none';onDone=null;
-$('#say').innerHTML='<em>1화 · 도착</em> — 끝<br><span style="font-size:15px;color:var(--dim)">지문 공명 '+S.res+'/4 · 다음 이야기: 2화 「'+way+'」 준비 중</span>';
+$('#say').innerHTML='<em>1화 · 도착</em> — 끝<br><span style="font-size:15px;color:var(--dim)">지문 공명 '+S.res+'/4 · 다음 이야기: 2화 「'+way+'」</span>';
 var box=$('#choices');box.innerHTML='';
-[['처음부터 다시',function(){reset();}],['내 대화 지문 찍기 (3분, 무료)',function(){location.href='/jimun/';}],['친구에게 보내기',share]].forEach(function(x){var b=document.createElement('button');b.className='ch';b.textContent=x[0];b.onclick=x[1];box.appendChild(b);});
+[['▶ 2화 「'+way+'」 이어서 보기',function(){location.href='/ep2/?r='+(S.ch.cross===0?'f':'c')+(S.code?'&t='+S.code:'')+'&g='+S.g;}],['처음부터 다시',function(){reset();}],['내 대화 지문 찍기 (3분, 무료)',function(){location.href='/jimun/';}],['친구에게 보내기',share]].forEach(function(x){var b=document.createElement('button');b.className='ch';b.textContent=x[0];b.onclick=x[1];box.appendChild(b);});
 }
 function share(){var u=location.origin+'/ep1/';var d={title:'잔향의 신대륙 · 1화',text:'내가 AI에게 건넨 말들로 지어진 세계래. 15분이면 돼.',url:u};
 if(navigator.share)navigator.share(d).catch(function(){});else{try{navigator.clipboard.writeText(u);toast('링크를 복사했어요');}catch(e){prompt('링크',u);}}}
