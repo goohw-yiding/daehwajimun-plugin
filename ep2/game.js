@@ -1,7 +1,7 @@
 (function(){
 var Q=new URLSearchParams(location.search);
 var A=Q.has('local')?'/ep2-assets/':(window.EP_BASE||'https://cdn.jsdelivr.net/gh/goohw-yiding/daehwajimun-plugin@game-assets/ep2/');
-var VID={f:{fin:1,ftree:1,fend:1,cin:1,clens:1,cend:0},m:{fin:0,ftree:0,fend:0,cin:0,clens:0,cend:0}};
+var VID={f:{fin:1,ftree:1,fend:1,cin:1,clens:1,cend:1},m:{fin:0,ftree:0,fend:0,cin:0,clens:0,cend:0}};
 var T32=window.T32||{};
 var S={g:null,code:null,route:null,step:0,ch:{},res:0,done:0};
 var E1={};try{E1=JSON.parse(localStorage.getItem('dj_ep1')||'{}')||{};}catch(e){}
