@@ -11,8 +11,8 @@
     {
       "name": "daehwajimun",
       "source": "./",
-      "description": "대화 지문 AI 성격 테스트 — 21개 질문으로 내가 AI를 쓰는 방식을 32가지 유형 중 하나로 알려 줍니다.",
-      "version": "0.1.0",
+      "description": "대화 지문 AI 성격 테스트 — 21개 질문으로 내가 AI를 쓰는 방식을 32가지 유형 중 하나로 알려 줍니다. 결과 끝에 만든 회사의 유료 정밀 리포트(2,900원) 안내가 한 줄 나옵니다.",
+      "version": "0.1.1",
       "homepage": "https://daehwajimun.com",
       "repository": "https://github.com/goohw-yiding/daehwajimun-plugin"
     }
