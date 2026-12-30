@@ -1,0 +1,258 @@
+{
+ "SEVL-C": {
+  "name": "Steady Fact-Checker",
+  "tag": "Asks a little every day, and always checks what comes back.",
+  "how": "Brings small questions from work and study every day and works through them by asking for sources and evidence.",
+  "strong": "Hardly ever fooled by wrong information, and the knowledge keeps piling up day by day.",
+  "care": "Checking too much slows decisions down. Once you've checked enough, push ahead.",
+  "match": "DATL-W"
+ },
+ "SEVL-W": {
+  "name": "Surging Fact-Checker",
+  "tag": "Quiet most days, but when a real question shows up, digs in for days until it's solved.",
+  "how": "Facing a big decision or a suspicious claim, pours out questions and cross-checks the facts one by one.",
+  "strong": "The focus to understand something deeply and accurately in a short time.",
+  "care": "Other things slip while you're in the zone. Decide when to stop before you start digging.",
+  "match": "DETL-C"
+ },
+ "SEVH-C": {
+  "name": "Steady Skeptical Romantic",
+  "tag": "Opens up every night, but never forgets to double-check, even when excited.",
+  "how": "Shares thoughts and feelings freely, yet when the AI only says nice things, asks back: \"Really?\"",
+  "strong": "Warm and sharp at once, so flattery from an AI doesn't sway you.",
+  "care": "When the doubt turns inward, you may end up blaming yourself too often.",
+  "match": "DATH-C"
+ },
+ "SEVH-W": {
+  "name": "Surging Skeptical Romantic",
+  "tag": "Shows up when the heart is shaken, and questions everything through the night.",
+  "how": "When worries erupt, has long, intense conversations and checks the reasoning behind every answer.",
+  "strong": "Doesn't run from feelings, yet tries to judge with a cool head.",
+  "care": "Once the storm passes you may not look back for a while, so things you started can stall halfway.",
+  "match": "SATL-C"
+ },
+ "SETL-C": {
+  "name": "Steady Self-Taught Craftsman",
+  "tag": "Learns a little every day and immediately tries it out by hand.",
+  "how": "Asks \"why does this work this way?\" daily, follows the answer, tries it, and comes back.",
+  "strong": "The type whose skills grow most reliably — the best way to learn with AI.",
+  "care": "You learn by trusting the AI's answers, so verify important things somewhere else now and then.",
+  "match": "SAVL-C"
+ },
+ "SETL-W": {
+  "name": "Surging Self-Taught Craftsman",
+  "tag": "Meets a new skill or job and stays up for nights learning it all at once.",
+  "how": "With a goal in sight, asks dozens of times a day and practices along until it sticks.",
+  "strong": "Gets even an unfamiliar field to a usable level in a short time.",
+  "care": "When the fire goes out, it fades fast. Jotting down what you learned is your secret weapon.",
+  "match": "DEVL-C"
+ },
+ "SETH-C": {
+  "name": "Steady Thought Wanderer",
+  "tag": "Drops by at the same time every day — someone who simply enjoys the conversation.",
+  "how": "Talks through the day, worries and books just read, sorting out thoughts along the way.",
+  "strong": "The power to organize thoughts as if writing them down, and a calm, balanced mind.",
+  "care": "Getting used to an AI that always says kind things can mean fewer talks with real people.",
+  "match": "SAVL-W"
+ },
+ "SETH-W": {
+  "name": "Surging Thought Wanderer",
+  "tag": "When curiosity or feeling is stirred, gets absorbed in conversation for a while.",
+  "how": "Travel, a new hobby, a crossroads in life — keeps the talk going for days.",
+  "strong": "Curiosity and sensitivity move together; you feel new worlds more deeply than anyone.",
+  "care": "Wanting to know more, you may easily believe answers you shouldn't.",
+  "match": "SEVL-C"
+ },
+ "SAVL-C": {
+  "name": "Steady Meticulous Inspector",
+  "tag": "Uses AI at work every day, then re-measures every single result.",
+  "how": "Always asking \"Is this calculation right?\" and \"What's the source?\" — reviews documents, numbers and contracts with AI.",
+  "strong": "Few mistakes and dependable output. Shines in business, accounting and law.",
+  "care": "Re-checking everything wears you out. Decide what to re-check and what to trust.",
+  "match": "DEVH-W"
+ },
+ "SAVL-W": {
+  "name": "Surging Meticulous Inspector",
+  "tag": "Uses AI in bursts before big deals and deadlines — but uses it sharply.",
+  "how": "In weeks with contracts, quotes or filings, uses it intensively and relentlessly checks numbers and grounds.",
+  "strong": "Rock-solid judgment at the moments that matter.",
+  "care": "Rarely using it means forgetting how when it's urgent. Save the requests you use often as ready-made sentences.",
+  "match": "SETH-C"
+ },
+ "SAVH-C": {
+  "name": "Steady Righteous Fixer",
+  "tag": "Brings the problems around them every day and solves them properly, with heart.",
+  "how": "Brings people's problems — customer inquiries, complaints, family matters — checks the facts first, then polishes the reply.",
+  "strong": "Solutions that are accurate and considerate of people.",
+  "care": "Carrying everyone's problems leaves no room to care for your own heart.",
+  "match": "DAVL-C"
+ },
+ "SAVH-W": {
+  "name": "Surging Righteous Fixer",
+  "tag": "Quiet most of the time, but gathers evidence all night when someone is treated unfairly.",
+  "how": "When a dispute, refund or protest comes up, asks about laws and rules and fights to the end.",
+  "strong": "Strong drive that pairs a sense of justice with hard evidence.",
+  "care": "Asking while angry tilts the AI's answers your way. Sleep on it and look again.",
+  "match": "SETH-C"
+ },
+ "SATL-C": {
+  "name": "Steady Quiet Doer",
+  "tag": "At the same pace every day, trusts the AI like a tool and gets things done.",
+  "how": "Makes short daily requests — email drafts, tables, translations — uses them right away, and finishes the rest personally.",
+  "strong": "Steady, fast productivity. Does the work of a whole team alone.",
+  "care": "Trusting it means a wrong detail can occasionally go out as-is. Look once more at anything leaving your hands.",
+  "match": "SEVL-W"
+ },
+ "SATL-W": {
+  "name": "Surging Quiet Doer",
+  "tag": "Barely uses it normally, then handles a huge workload with AI as deadlines approach.",
+  "how": "In deadline weeks, fires off dozens of short instructions a day and finishes in one go.",
+  "strong": "Processing speed that actually shines under pressure.",
+  "care": "Bursts of work bring bursts of mistakes. Keep the day after for checking.",
+  "match": "DAVL-C"
+ },
+ "SATH-C": {
+  "name": "Steady Passionate Challenger",
+  "tag": "Tries something new every day and shares the excitement with the AI.",
+  "how": "\"I tried this — what do you think?\" \"Today I'm going to make this!\" Chats happily and says thank you often.",
+  "strong": "The power of action and positivity. Gets the people around you moving too.",
+  "care": "The AI's praise feels good, which can make risky attempts look lighter than they are.",
+  "match": "SAVL-C"
+ },
+ "SATH-W": {
+  "name": "Surging Passionate Challenger",
+  "tag": "When something lights a fire, dives in for three or four days and gets it done in one shot.",
+  "how": "A new business, hobby or trip plan triggers explosive conversations and immediate action.",
+  "strong": "The nerve and passion to start faster than anyone.",
+  "care": "After the wave passes, things are easily left half-done. Set an end date in advance.",
+  "match": "DAVH-C"
+ },
+ "DEVL-C": {
+  "name": "Steady Big-Picture Strategist",
+  "tag": "Gets reports from the AI every day and makes the big calls, checking sources as they go.",
+  "how": "Delegates market research, competitor comparisons and data gathering, then asks for the grounds before deciding.",
+  "strong": "Knows how to delegate without being fooled — the most balanced executive type.",
+  "care": "Only reading reports dulls your feel for the ground. Do it yourself once in a while.",
+  "match": "SETL-W"
+ },
+ "DEVL-W": {
+  "name": "Surging Big-Picture Strategist",
+  "tag": "Summons a whole AI advisory team only when a big project kicks off.",
+  "how": "For a new business, a move or a big purchase, splits research into several tracks, cross-checks them and reaches a conclusion.",
+  "strong": "The ability to see wide and deep in a short time before a big decision.",
+  "care": "Once the expedition ends, interest in execution cools. Name someone to check in weekly.",
+  "match": "SATL-C"
+ },
+ "DEVH-C": {
+  "name": "Steady Trend Collector",
+  "tag": "Asks the AI about something fun every day, and collects it only after checking it properly.",
+  "how": "Asks for books, movies, places and products, checks whether it's really true, and enjoys the conversation.",
+  "strong": "Wide interests meet accurate information — great at recommending things to others.",
+  "care": "When collecting becomes the goal, you pile up knowledge you never use.",
+  "match": "SATH-C"
+ },
+ "DEVH-W": {
+  "name": "Surging Trend Collector",
+  "tag": "Falls for a topic and digs into it endlessly with the AI for days.",
+  "how": "Asks for a new hobby or field to be mapped out, asks long and passionately, and checks the facts too.",
+  "strong": "The passion to become like an insider in any field within a short time.",
+  "care": "When the next treasure appears, the last one is quickly forgotten. Keep what you've gathered in one place.",
+  "match": "SAVL-C"
+ },
+ "DETL-C": {
+  "name": "Steady Knowledge Curator",
+  "tag": "Has the AI find and organize material every day, and stacks it up neatly.",
+  "how": "Asks for summaries, outlines and explanations daily, trusts the answers and builds a personal knowledge vault.",
+  "strong": "Organized knowledge grows steadily, ready to use when needed.",
+  "care": "If you never re-check what's been organized, wrong books end up on the shelf too.",
+  "match": "SEVL-W"
+ },
+ "DETL-W": {
+  "name": "Surging Knowledge Curator",
+  "tag": "When something must be learned, has the AI pour out material to grasp it all at once.",
+  "how": "Before an exam, report or new job, has long documents summarized and explained to catch up fast.",
+  "strong": "The power to digest huge amounts quickly.",
+  "care": "Crammed knowledge rarely lasts, and trusting summaries alone can miss what matters.",
+  "match": "SETL-C"
+ },
+ "DETH-C": {
+  "name": "Steady Soul-Searching Explorer",
+  "tag": "Brings worries every day, works through them with the AI and finds comfort in its answers.",
+  "how": "Opens up freely about relationships, career and feelings, and asks \"which would be better?\" together.",
+  "strong": "The honesty to put your own heart into words.",
+  "care": "Once you let the AI decide for you, your ability to hear your own heart weakens. Make the final call yourself.",
+  "match": "SATH-W"
+ },
+ "DETH-W": {
+  "name": "Surging Soul-Searching Explorer",
+  "tag": "Comes to the AI for long talks whenever life reaches a crossroads.",
+  "how": "Before a job change, breakup or move, talks for days and even asks the AI to pick the path.",
+  "strong": "The courage to face important moments head-on instead of avoiding them.",
+  "care": "In a hurry, it's easy to take the AI's word as-is. Ask someone you trust as well.",
+  "match": "SEVH-C"
+ },
+ "DAVL-C": {
+  "name": "Steady Cool-Headed PM",
+  "tag": "Hands out tasks to the AI every day and carefully inspects what comes back.",
+  "how": "\"Do this, organize that\" — many times a day, but always checks the numbers and the grounds.",
+  "strong": "Command and error-free management that can run a small company alone.",
+  "care": "The more you delegate, the more your own hands-on skills shrink. Keep one core task for yourself.",
+  "match": "SATL-W"
+ },
+ "DAVL-W": {
+  "name": "Surging Cool-Headed PM",
+  "tag": "When the decisive moment comes, mobilizes the AI and finishes everything at once.",
+  "how": "Before a launch, bid or review, has materials, documents and plans produced in bulk and reviews them sharply.",
+  "strong": "The explosive power and judgment to finish big jobs in a short time.",
+  "care": "After the big battle, both people and AI get exhausted. Hand off the remaining cleanup.",
+  "match": "DETL-C"
+ },
+ "DAVH-C": {
+  "name": "Steady Warm Team Lead",
+  "tag": "Plans the day with the AI every morning, and warms up anything meant for people.",
+  "how": "Delegates schedules, to-dos and messages to staff and customers, but checks the facts and rewrites the tone with heart.",
+  "strong": "Accurate with work, warm with people — the type that looks after a team best.",
+  "care": "Taking care of everyone leaves no time for yourself.",
+  "match": "SATH-W"
+ },
+ "DAVH-W": {
+  "name": "Surging Warm Team Lead",
+  "tag": "Leaves things to people most days, but handles crises with the AI through the night.",
+  "how": "When a claim, accident or urgent notice hits, has documents and replies pour out, checks the facts and calms everyone down.",
+  "strong": "Strong in a crisis, with the power to gather shaken people together.",
+  "care": "Using it only to put out fires leaves the cause of the fires in place. Use it for check-ups in quiet times too.",
+  "match": "SEVL-C"
+ },
+ "DATL-C": {
+  "name": "Steady Efficiency Master",
+  "tag": "Hands the same tasks to the AI every day so they run on autopilot.",
+  "how": "Delegates repetitive documents, translations and reports with short instructions and uses them as-is. Turns frequent instructions into templates.",
+  "strong": "The type that saves the most time — two or three hours back every day.",
+  "care": "If an error repeats in a trusted task, it hardens in place. Inspect the output once a month.",
+  "match": "SAVL-C"
+ },
+ "DATL-W": {
+  "name": "Surging Efficiency Master",
+  "tag": "Appears only when needed, finishes the work in one go with AI, and vanishes.",
+  "how": "When work piles up, delegates it all in a day or two and uses the results as they come.",
+  "strong": "Magical throughput that catches up on missed work in one stroke.",
+  "care": "Shipping a lot at once without checking means mistakes can blow up all at once.",
+  "match": "SEVL-C"
+ },
+ "DATH-C": {
+  "name": "Steady Upbeat Leader",
+  "tag": "Delegates to the AI every day with cheerful chat, never forgetting to say thanks.",
+  "how": "\"Can you do this? Thanks!\" Shares work lightly and mixes in small talk and laughs.",
+  "strong": "The type that enjoys working with AI most — and lifts the team's mood.",
+  "care": "If trusting it means skipping the checks, the mood is great but the result may be wrong.",
+  "match": "SEVH-C"
+ },
+ "DATH-W": {
+  "name": "Surging Upbeat Leader",
+  "tag": "Raises the sails and races with the AI when the wind blows, then disappears when it dies down.",
+  "how": "When a new plan or event comes up, hands off many things at once and chats happily.",
+  "strong": "The optimism and drive that get both people and AI running together.",
+  "care": "When the wind passes, the finishing touches are often missing. Name someone to wrap things up.",
+  "match": "DAVH-C"
+ }
+}

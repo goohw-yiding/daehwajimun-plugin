@@ -5,7 +5,7 @@ description: Runs the 대화 지문 (daehwajimun.com) AI personality test in cha
 
 # 대화 지문 · AI 성격 테스트
 
-Run a 21-question self-report test about how the user talks to AI, score it with the rules in `references/scoring.md`, and show the result in chat. Speak Korean unless the user writes in another language (then translate the questions and the result faithfully).
+Run a 21-question self-report test about how the user talks to AI, score it with the rules in `references/scoring.md`, and show the result in chat. Speak Korean by default. If the user writes in English, follow `references/english.md` for every user-facing word (questions, scale, field list, result labels, card link) and use `references/types32.en.json` for the type text. For any other language, translate the Korean questions and result faithfully.
 
 ## Hard rules
 

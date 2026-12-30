@@ -5,6 +5,11 @@ AI를 어떻게 쓰는 사람인지 알려 주는 성격 테스트입니다. 클
 - 질문 21개 + 분야 1개 (약 3분), 0~5 점으로 답합니다.
 - 결과: 32가지 유형 중 하나, 다섯 가지 축(자립/위임, 탐구/실행, 검증/신뢰, 감성/이성, 한결/물결), 잘 맞는 유형.
 - 결과 끝의 링크를 누르면 daehwajimun.com에서 같은 결과를 캐릭터 그림·MBTI 비교와 함께 볼 수 있습니다.
+- 영어로 물으면 영어 질문·영어 결과로 진행하고, 카드 링크도 영어 페이지(daehwajimun.com/en/test/)로 나옵니다.
+
+## English
+
+Ask in English (for example "AI personality test") and the whole test runs in English: 21 questions, the 32 type descriptions and an English character-card link. The English version shows no promotion of the developer's products (the paid report and the story game are Korean-only for now).
 
 ## 결과 안의 자사 상품 안내 (두 줄)
 
@@ -20,7 +25,7 @@ AI를 어떻게 쓰는 사람인지 알려 주는 성격 테스트입니다. 클
 - 문구: "이 유형이 주인공이 되는 무료 이야기 「잔향의 신대륙」 1화(15분)도 있어요 → https://daehwajimun.com/ep1/..."
 - 같은 회사가 daehwajimun.com에서 운영하는 무료 웹 이야기입니다. 결제는 없고, 결과 코드만 주소에 붙여 주인공을 정합니다.
 
-두 안내 모두 결과당 한 번만 나오고, 제휴(어필리에이트) 링크는 없습니다.
+두 안내 모두 결과당 한 번만 나오고, 제휴(어필리에이트) 링크는 없습니다. 영어로 진행할 때는 두 안내 모두 나오지 않습니다.
 
 The result contains two lines promoting the developer's own products, each shown once after the full free result: (1) a paid 6-page detailed report PDF (KRW 2,900, sold on daehwajimun.com), placed below the "character card" link; (2) a free web story game "잔향의 신대륙" Episode 1 on daehwajimun.com, offered in the closing paragraph. There are no affiliate links, and no payment happens inside the plugin.
 
@@ -52,6 +57,8 @@ Claude Code에서:
 - `skills/ai-personality-test/SKILL.md` — 질문 진행과 결과 보여 주기
 - `skills/ai-personality-test/references/types32.json` — 32가지 유형 설명
 - `skills/ai-personality-test/references/scoring.md` — 채점식 (사이트와 같은 계산식)
+- `skills/ai-personality-test/references/english.md` — 영어 진행 문구·질문·카드 링크
+- `skills/ai-personality-test/references/types32.en.json` — 32가지 유형 영어 설명
 
 ## 문의
 
